@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurora Estética Avanzada</title>
+<meta name="claude:search" content="Landing page de uma clínica de estética fictícia, feita como projeto conceito de portfólio. Mostra tratamentos faciais e corporais com fotos, um quiz que indica o tratamento ideal, o ambiente da clínica, etapas do atendimento, dúvidas frequentes e agendamento pelo WhatsApp. Visual sofisticado em verde-oliva profundo, areia e champanhe.">
+<meta name="description" content="Aurora Estética Avanzada: tratamientos faciales y corporales con evaluación individual. Descubre el tratamiento ideal y agenda por WhatsApp.">
+<meta name="theme-color" content="#2e3626">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--olive:#2e3626;--olive-2:#3c4632;--sand:light-dark(#f5efe6,#171a13);--card:light-dark(#fffdf9,#20241b);--ink:light-dark(#1f2219,#efe9df);--soft:light-dark(#646a5b,#b7b8aa);--gold:#d2b07a;--gold-d:#a88350;--line:light-dark(#e4dccd,#323829)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.02;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(40px,5.6vw,68px)}h1 em,h2 em{font-style:italic;font-weight:500;color:var(--gold-d)}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+section{padding:112px 0}
+.lead{color:var(--soft);font-size:18px;max-width:54ch}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--gold-d);margin-bottom:18px}
+.kicker::before{content:"";width:28px;height:1px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;border-radius:999px;background:var(--gold);color:#1f2219;font:700 16px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,background .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);background:#e2c493;box-shadow:0 16px 34px #d2b07a40}
+.btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.btn.line:hover{background:#ffffff14}
+.btn.dark{background:var(--olive);color:#f5efe6}.btn.dark:hover{background:var(--olive-2)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}.reveal.on{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ Cabeçalho ============ -->
+<style>
+header{position:fixed;top:0;left:0;right:0;z-index:40;color:#f5efe6;transition:background .35s,box-shadow .35s,color .35s}
+header.solid{background:color-mix(in srgb,var(--olive) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 30px #0002}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;font:600 28px "Cormorant Garamond",serif;letter-spacing:.02em}
+.logo small{display:block;font:600 10.5px Manrope,sans-serif;letter-spacing:.24em;color:var(--gold);margin-top:-4px}
+header nav{display:flex;gap:30px}
+header nav a{color:#e8e2d6;text-decoration:none;font-weight:500;font-size:15px}
+header nav a:hover{color:var(--gold)}
+header .btn{min-height:46px;padding:0 22px;font-size:15px}
+@media(max-width:920px){header nav{display:none}}
+@media(max-width:420px){header .btn{padding:0 16px;font-size:14px}.logo{font-size:24px}}
+</style>
+<header id="topo">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Aurora Estética, inicio">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="23" r="11" fill="none" stroke="#d2b07a" stroke-width="1.6"/><path d="M5 23h30" stroke="#d2b07a" stroke-width="1.6"/><path d="M20 4v6M9 9l4 4M31 9l-4 4" stroke="#d2b07a" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>Aurora<small>ESTÉTICA AVANZADA</small></span>
+    </a>
+    <nav aria-label="Secciones">
+      <a href="#tratamentos">Tratamientos</a>
+      <a href="#descubra">Descubre el tuyo</a>
+      <a href="#espaco">El espacio</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#duvidas">Preguntas</a>
+    </nav>
+    <a class="btn" href="#agendar">Agendar</a>
+  </div>
+</header>
+
+<!-- ============ Hero ============ -->
+<style>
+.hero{background:var(--olive);color:#f5efe6;padding:150px 0 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:120px;background:var(--sand)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:60px;align-items:end;position:relative;z-index:1}
+.hero .txt{padding-bottom:170px}
+.hero h1{font-size:clamp(54px,7.4vw,104px);font-weight:500}
+.hero h1 em{color:var(--gold)}
+.hero p{color:#cfd0c2;font-size:19px;max-width:46ch;margin:28px 0 38px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.provas{display:flex;flex-wrap:wrap;gap:34px;margin-top:52px}
+.provas div{font-size:14px;color:#c4c6b7;max-width:16ch;line-height:1.4}
+.provas b{display:block;font:600 34px "Cormorant Garamond",serif;color:var(--gold);line-height:1;margin-bottom:6px}
+.retrato{position:relative;aspect-ratio:4/5;border-radius:340px 340px 28px 28px;overflow:hidden;box-shadow:0 40px 90px #0006}
+.retrato img{width:100%;height:100%;object-fit:cover;transform:scale(1.1);transition:transform 2s cubic-bezier(.2,.7,.2,1)}
+.retrato.on img{transform:scale(1)}
+.cartao{position:absolute;left:-40px;bottom:150px;background:var(--card);color:var(--ink);border-radius:22px;padding:18px 20px;box-shadow:0 24px 50px #0004;display:flex;gap:14px;align-items:center;max-width:280px;animation:flut 6s ease-in-out infinite;z-index:2}
+.cartao i{flex:none;width:46px;height:46px;border-radius:50%;background:var(--olive);display:grid;place-items:center}
+.cartao b{display:block;font-size:15px}.cartao span{font-size:13px;color:var(--soft)}
+@keyframes flut{50%{transform:translateY(-10px)}}
+.foto-wrap{position:relative}
+@media(max-width:920px){.hero{padding-top:120px}.hero .wrap{grid-template-columns:1fr;gap:20px}.hero .txt{padding-bottom:20px}.foto-wrap{max-width:460px;margin:0 auto;width:100%}.cartao{left:12px;bottom:40px}}
+</style>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="txt">
+      <h1 class="reveal">Tu mejor piel, <em>sin prisa.</em></h1>
+      <p class="reveal d1">Tratamientos faciales y corporales planificados a partir de una evaluación individual. Resultados naturales, protocolos seguros y un espacio pensado para que desconectes.</p>
+      <div class="ctas reveal d2">
+        <a class="btn" href="#agendar">Agendar evaluación</a>
+        <a class="btn line" href="#descubra">Descubrir mi tratamiento</a>
+      </div>
+      <div class="provas reveal d3">
+        <div><b>1:1</b>evaluación individual antes de todo</div>
+        <div><b>6</b>protocolos faciales y corporales</div>
+        <div><b>Sáb.</b>también atendemos los sábados</div>
+      </div>
+    </div>
+    <div class="foto-wrap reveal d1">
+      <div class="retrato" id="retrato"><img src="../imagens/capa.jpg" alt="Mujer sonriendo con los ojos cerrados y la mano en el rostro, piel luminosa" width="960" height="1200" fetchpriority="high"></div>
+      <div class="cartao"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d2b07a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></i><div><b>Plan a medida</b><span>armado en tu primera consulta</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Tratamentos ============ -->
+<style>
+.cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.abas{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px}
+.abas button{min-height:46px;padding:0 22px;border-radius:999px;border:0;background:transparent;color:var(--ink);font:600 15px Manrope,sans-serif;cursor:pointer;transition:all .3s}
+.abas button[aria-selected=true]{background:var(--olive);color:#f5efe6}
+.trat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.tc{background:var(--card);border-radius:30px;overflow:hidden;display:flex;flex-direction:column;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s;animation:entra .6s both}
+.tc:nth-child(2){animation-delay:.08s}.tc:nth-child(3){animation-delay:.16s}
+@keyframes entra{from{opacity:0;transform:translateY(20px)}}
+.tc:hover{transform:translateY(-8px);box-shadow:0 30px 60px #2e362622}
+.tc .img{aspect-ratio:4/3;overflow:hidden;position:relative}
+.tc .img img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.tc:hover .img img{transform:scale(1.07)}
+.tc .tempo{position:absolute;left:14px;bottom:14px;background:#1f2219cc;color:#f5efe6;backdrop-filter:blur(6px);font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.tc .c{padding:26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tc h3{font-size:30px}
+.tc p{margin:0;color:var(--soft);font-size:15.5px}
+.tc ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:6px;font-size:14px}
+.tc li{display:flex;gap:8px;align-items:flex-start}
+.tc li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-top:8px}
+.tc a{margin-top:auto;padding-top:16px;color:var(--ink);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.tc a span{border-bottom:1.5px solid var(--gold)}
+.tc a:hover{color:var(--gold-d)}
+@media(max-width:980px){.trat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.trat{grid-template-columns:1fr}.abas{width:100%}.abas button{flex:1;padding:0 10px}}
+</style>
+<section id="tratamentos">
+  <div class="wrap">
+    <div class="cab">
+      <div class="reveal"><div class="kicker">Tratamientos</div><h2>Cuidado para <em>rostro y cuerpo</em></h2></div>
+      <div class="abas reveal d1" role="tablist" aria-label="Categorías" id="abas"></div>
+    </div>
+    <div class="trat" id="trat" role="tabpanel"></div>
+  </div>
+</section>
+
+<!-- ============ Quiz ============ -->
+<style>
+.quiz{background:var(--olive);color:#f5efe6;position:relative;overflow:hidden}
+.quiz::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;border:1px solid #d2b07a33;right:-260px;top:-260px}
+.quiz::after{content:"";position:absolute;width:500px;height:500px;border-radius:50%;border:1px solid #d2b07a22;right:-160px;top:-160px}
+.quiz .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:70px;align-items:center;position:relative;z-index:1}
+.quiz .lead{color:#c4c6b7}
+.painel{background:var(--card);color:var(--ink);border-radius:34px;padding:40px;box-shadow:0 40px 80px #0005;min-height:470px;display:flex;flex-direction:column}
+.barra{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-bottom:28px}
+.barra i{display:block;height:100%;background:var(--gold);border-radius:3px;transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.etapa{font-size:13px;font-weight:700;color:var(--gold-d);margin-bottom:8px}
+.painel h3{font-size:clamp(28px,3vw,36px);margin-bottom:22px}
+.opcoes{display:grid;gap:12px}
+.opcoes button{display:flex;align-items:center;gap:14px;min-height:62px;padding:12px 18px;border-radius:18px;border:1.5px solid var(--line);background:var(--sand);color:var(--ink);font:600 16px Manrope,sans-serif;text-align:left;cursor:pointer;transition:all .25s}
+.opcoes button:hover{border-color:var(--gold);transform:translateX(4px)}
+.opcoes button i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--card);border:1.5px solid var(--line);display:grid;place-items:center;font-style:normal;font-size:14px;color:var(--gold-d)}
+.voltar{margin-top:auto;padding-top:20px;align-self:flex-start;background:none;border:0;color:var(--soft);font:600 14px Manrope,sans-serif;cursor:pointer;min-height:44px}
+.resultado{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:center;animation:entra .6s both}
+.resultado img{width:150px;height:180px;object-fit:cover;border-radius:90px 90px 18px 18px}
+.resultado h3{margin-bottom:8px}
+.resultado p{margin:0 0 18px;color:var(--soft)}
+.passo-q{animation:entra .45s both}
+@media(max-width:920px){.quiz .wrap{grid-template-columns:1fr;gap:40px}}
+@media(max-width:520px){.painel{padding:26px}.resultado{grid-template-columns:1fr}.resultado img{width:100%;height:220px}}
+</style>
+<section class="quiz" id="descubra">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">En 30 segundos</div>
+      <h2 style="color:#f5efe6">Descubre el tratamiento <em style="color:var(--gold)">ideal para ti</em></h2>
+      <p class="lead" style="margin-top:22px">Responde tres preguntas rápidas y mira qué protocolo encaja con tu objetivo. Después solo confírmalo en la evaluación.</p>
+    </div>
+    <div class="painel reveal d1" id="painel" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ============ O espaço ============ -->
+<style>
+.espaco{padding:0;position:relative;min-height:640px;display:grid;align-items:end;overflow:hidden;color:#f5efe6}
+.espaco img{position:absolute;inset:-60px 0;width:100%;height:calc(100% + 120px);object-fit:cover;will-change:transform}
+.espaco::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1b1f15ee 0%,#1b1f1599 45%,transparent 80%);z-index:1}
+.espaco .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:110px;width:100%}
+.espaco h2{color:#f5efe6;max-width:13ch}
+.espaco p{color:#d8d6ca;font-size:18px;max-width:46ch;margin:22px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chips span{border:1px solid #f5efe655;border-radius:999px;padding:9px 16px;font-size:14px;backdrop-filter:blur(4px);background:#ffffff0d}
+</style>
+<section class="espaco" id="espaco">
+  <img id="esp-img" src="../imagens/ambiente.jpg" alt="Sala de espera de la clínica con sillones, panel de madera y camilla al fondo" loading="lazy">
+  <div class="wrap reveal">
+    <div class="kicker">El espacio</div>
+    <h2>Un refugio en medio de la <em style="color:var(--gold)">rutina</em></h2>
+    <p>Luz tenue, silencio y salas individuales. Cada detalle está pensado para que tu tiempo aquí sea también un momento de descanso.</p>
+    <div class="chips"><span>Salas individuales</span><span>Materiales desechables</span><span>Té y agua en la recepción</span><span>Estacionamiento cercano</span></div>
+  </div>
+</section>
+
+<!-- ============ Como funciona ============ -->
+<style>
+.linha{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative;margin-top:20px}
+.linha::before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:var(--line)}
+.linha .progresso{position:absolute;left:0;top:27px;height:1px;background:var(--gold);width:0;transition:width 1.8s cubic-bezier(.2,.7,.2,1)}
+.linha.on .progresso{width:100%}
+.pt{position:relative}
+.pt .n{width:56px;height:56px;border-radius:50%;background:var(--sand);border:1.5px solid var(--gold);display:grid;place-items:center;font:600 24px "Cormorant Garamond",serif;color:var(--gold-d);position:relative;z-index:1}
+.pt h3{font-size:26px;margin:22px 0 8px}
+.pt p{margin:0;color:var(--soft);font-size:15.5px}
+@media(max-width:860px){.linha{grid-template-columns:1fr 1fr;row-gap:40px}.linha::before,.linha .progresso{display:none}}
+@media(max-width:520px){.linha{grid-template-columns:1fr}}
+</style>
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="cab reveal"><div><div class="kicker">Cómo funciona</div><h2>Del primer contacto <em>al resultado</em></h2></div></div>
+    <div class="linha" id="linha">
+      <span class="progresso" aria-hidden="true"></span>
+      <div class="pt"><span class="n">1</span><h3>Nos escribes</h3><p>Por WhatsApp, cuéntanos qué quieres tratar y elige un horario.</p></div>
+      <div class="pt"><span class="n">2</span><h3>Evaluación</h3><p>Analizamos tu piel, tu historial y tus objetivos, con calma.</p></div>
+      <div class="pt"><span class="n">3</span><h3>Plan a medida</h3><p>Recibes el protocolo, el número de sesiones y la inversión.</p></div>
+      <div class="pt"><span class="n">4</span><h3>Seguimiento</h3><p>Registramos la evolución y ajustamos el plan cuando sea necesario.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Compromissos ============ -->
+<style>
+.comp{background:var(--card)}
+.comp .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:70px;align-items:center}
+.duas{position:relative;aspect-ratio:1/1.05}
+.duas .a{position:absolute;inset:0 26% 14% 0;border-radius:30px;overflow:hidden}
+.duas .b{position:absolute;right:0;bottom:0;width:50%;aspect-ratio:3/4;border-radius:200px 200px 24px 24px;overflow:hidden;border:8px solid var(--card);box-shadow:0 30px 60px #0002}
+.duas img{width:100%;height:100%;object-fit:cover}
+.lista{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:4px}
+.lista li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.lista i{width:48px;height:48px;border-radius:50%;background:var(--sand);display:grid;place-items:center}
+.lista b{display:block;font:600 24px "Cormorant Garamond",serif}
+.lista span{color:var(--soft);font-size:15px}
+@media(max-width:920px){.comp .wrap{grid-template-columns:1fr;gap:50px}.duas{max-width:520px}}
+</style>
+<section class="comp">
+  <div class="wrap">
+    <div class="duas reveal">
+      <div class="a"><img src="../imagens/mascara.jpg" alt="Profesional aplicando una mascarilla facial con pincel a una clienta recostada" loading="lazy"></div>
+      <div class="b"><img src="../imagens/serum.jpg" alt="Frasco ámbar de sérum sobre un pedestal de madera" loading="lazy"></div>
+    </div>
+    <div class="reveal d1">
+      <div class="kicker">Nuestros compromisos</div>
+      <h2>La estética seria se hace con <em>criterio</em></h2>
+      <ul class="lista">
+        <li><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a88350" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></i><div><b>Evaluación antes de todo</b><span>Nada se indica sin entender tu piel y lo que esperas.</span></div></li>
+        <li><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a88350" stroke-width="1.8" aria-hidden="true"><path d="M12 21C7 17 4 13.5 4 9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5c0 4-3 7.5-8 11.5Z"/></svg></i><div><b>Resultado natural</b><span>Realzar lo que es tuyo, con cambios graduales y armoniosos.</span></div></li>
+        <li><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a88350" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6Z"/><path d="M9 12l2 2 4-4"/></svg></i><div><b>Bioseguridad en cada etapa</b><span>Materiales desechables y ambiente higienizado entre atenciones.</span></div></li>
+        <li><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a88350" stroke-width="1.8" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></i><div><b>Evolución registrada</b><span>Acompañamos cada sesión y ajustamos el plan cuando hace falta.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Dúvidas ============ -->
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:70px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:72px;font:600 24px "Cormorant Garamond",serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--gold);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a88350' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 24px;color:var(--soft);max-width:60ch}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr;gap:20px}}
+</style>
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <div class="reveal"><div class="kicker">Preguntas</div><h2>Preguntas <em>frecuentes</em></h2><p class="lead" style="margin-top:20px">¿No encontraste la tuya? El equipo responde por WhatsApp en horario comercial.</p></div>
+    <div class="reveal d1" id="faq"></div>
+  </div>
+</section>
+
+<!-- ============ Agendar ============ -->
+<style>
+.agendar{background:var(--olive);color:#f5efe6}
+.agendar .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center}
+.agendar .lead{color:#c4c6b7}
+.info{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:16px}
+.info li{display:flex;gap:14px;align-items:center;color:#e1ddd1}
+.info i{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid #d2b07a66;display:grid;place-items:center}
+form.ag{background:var(--card);color:var(--ink);border-radius:34px;padding:38px;display:grid;gap:18px;box-shadow:0 40px 80px #0005}
+form.ag label{display:grid;gap:7px;font-weight:600;font-size:14px}
+form.ag input,form.ag select,form.ag textarea{font:16px Manrope,sans-serif;padding:13px 15px;border-radius:14px;border:1.5px solid var(--line);background:var(--sand);color:var(--ink);width:100%;min-height:52px}
+form.ag textarea{min-height:90px;resize:vertical}
+.per{display:flex;flex-wrap:wrap;gap:8px}
+.per button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--sand);color:var(--ink);font:600 14px Manrope,sans-serif;cursor:pointer}
+.per button[aria-pressed=true]{background:var(--olive);border-color:var(--olive);color:#f5efe6}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+form.ag input[type=date]{min-height:52px;height:52px}
+.err{color:#c0392b;font-size:13px;min-height:1em;font-weight:500}
+.ok{display:none;background:#e9efe0;color:#2e3626;border-radius:14px;padding:14px;font-size:14px}
+.ok a{color:inherit;font-weight:700}
+@media(max-width:920px){.agendar .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){form.ag{padding:24px}.r2{grid-template-columns:1fr}}
+</style>
+<section class="agendar" id="agendar">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Agenda</div>
+      <h2 style="color:#f5efe6">Reserva tu <em style="color:var(--gold)">evaluación</em></h2>
+      <p class="lead" style="margin-top:20px">Completa los campos y tu mensaje sale listo para nuestro WhatsApp. Confirmamos el horario contigo enseguida.</p>
+      <ul class="info">
+        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d2b07a" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></i><span id="i-end"></span></li>
+        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d2b07a" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span id="i-hor"></span></li>
+        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d2b07a" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></i><span id="i-ig"></span></li>
+      </ul>
+    </div>
+    <form class="ag reveal d1" id="form" novalidate>
+      <label>Tu nombre<input id="f-nome" autocomplete="name" placeholder="¿Cómo te llamamos?"><span class="err" id="e-nome"></span></label>
+      <div class="r2">
+        <label>WhatsApp<input id="f-tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000"><span class="err" id="e-tel"></span></label>
+        <label>Fecha preferida<input type="date" id="f-data"></label>
+      </div>
+      <div><div style="font-weight:600;font-size:14px;margin-bottom:8px">Horario</div><div class="per" id="per" role="group" aria-label="Horario"></div></div>
+      <label>Tratamiento de interés<select id="f-trat"></select></label>
+      <label>Cuéntanos un poco (opcional)<textarea id="f-msg" placeholder="Ej.: quiero tratar manchas y mejorar la textura de la piel"></textarea></label>
+      <button class="btn dark" type="submit" style="width:100%">Enviar por WhatsApp</button>
+      <div class="ok" id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ Rodapé ============ -->
+<style>
+footer{background:#1f2419;color:#a9ab9c;padding:56px 0 30px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h4{color:#f5efe6;font:700 14px Manrope,sans-serif;margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{color:#e1ddd1;text-decoration:none}footer a:hover{color:var(--gold)}
+.cred{border-top:1px solid #ffffff14;margin-top:40px;padding-top:22px;font-size:13px;color:#83867a;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px #0004;transition:transform .25s}
+.wa:hover{transform:scale(1.08)}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><div class="logo" style="color:#f5efe6">Aurora</div><p style="margin:10px 0 0;max-width:38ch">Estética facial y corporal con evaluación individual y resultados naturales.</p></div>
+      <div><h4>Navega</h4><ul><li><a href="#tratamentos">Tratamientos</a></li><li><a href="#descubra">Descubre el tuyo</a></li><li><a href="#espaco">El espacio</a></li><li><a href="#agendar">Agendar</a></li></ul></div>
+      <div><h4>Responsable técnica</h4><ul><li>Nombre y registro profesional en el sitio real</li></ul></div>
+    </div>
+    <div class="cred"><span>© <span id="ano"></span> Aurora Estética Avanzada · Proyecto conceptual de portafolio</span><span>Fotos: Unsplash (Simon Ebele, Rosa Rafael, Kimia Kazemi, Kadarius Seegars, Sherzod Gulomov, Massage à Domicile)</span></div>
+  </div>
+</footer>
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Hablar por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.3-.7-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+
+<script>
+{
+/* =========================================================
+   CONFIGURAÇÃO — edite só esta parte
+   ========================================================= */
+const CLINICA = {
+  whatsapp: "5585900000000",               // DDI + DDD + número, só dígitos
+  endereco: "Rua das Flores, 120 · Centro",
+  horario: "Lun a vie, 9 h a 19 h · Sáb, 9 h a 13 h",
+  instagram: "@aurora.estetica"
+};
+
+const TRATAMENTOS = [
+  {id:"limpeza", cat:"Facial", nome:"Limpieza facial profunda", tempo:"60 min", foto:"../imagens/limpeza.jpg",
+   texto:"Elimina impurezas, destapa los poros y devuelve la luminosidad a la piel.", itens:["Para todo tipo de piel","Extracción cuidadosa","Mascarilla calmante al final"]},
+  {id:"peeling", cat:"Facial", nome:"Peeling químico", tempo:"Protocolo en sesiones", foto:"../imagens/mascara.jpg",
+   texto:"Renueva la capa superficial de la piel y suaviza manchas y marcas.", itens:["Unifica el tono","Indicado tras la evaluación","Cuidados posteriores guiados"]},
+  {id:"skincare", cat:"Facial", nome:"Skincare guiado", tempo:"40 min", foto:"../imagens/serum.jpg",
+   texto:"Una rutina de cuidados en casa pensada para tu piel.", itens:["Análisis de tus productos","Rutina de mañana y noche","Control incluido"]},
+  {id:"drenagem", cat:"Corporal", nome:"Drenaje linfático", tempo:"50 min", foto:"../imagens/massagem.jpg",
+   texto:"Reduce la hinchazón, mejora la circulación y da sensación de ligereza.", itens:["Técnica manual","Ideal como rutina","Paquetes de sesiones"]},
+  {id:"radio", cat:"Corporal", nome:"Radiofrecuencia", tempo:"45 min", foto:"../imagens/ambiente.jpg",
+   texto:"Calienta capas profundas para mejorar la firmeza del rostro y el cuerpo.", itens:["Sin tiempo de recuperación","Sesiones semanales","Indicado tras la evaluación"]},
+  {id:"relax", cat:"Bienestar", nome:"Masaje relajante", tempo:"60 min", foto:"../imagens/massagem.jpg",
+   texto:"Alivia tensiones y calma la mente con aceites aromáticos.", itens:["Aceites naturales","Sala individual","Ideal para regalar"]}
+];
+
+const FAQ = [
+  ["¿La evaluación es obligatoria?","Sí. En ella entendemos tu piel e indicamos el tratamiento adecuado, con el número de sesiones y la inversión."],
+  ["¿Cuánto tiempo tarda en verse el resultado?","Depende del protocolo. Algunos muestran diferencia desde la primera sesión; otros evolucionan a lo largo de las semanas. Todo se explica en la evaluación."],
+  ["¿Los procedimientos duelen?","La mayoría son cómodos. Cuando hay alguna molestia, te avisamos antes y usamos técnicas para minimizarla."],
+  ["¿Qué formas de pago aceptan?","Pix (pago instantáneo brasileño), tarjeta de débito y crédito, con cuotas en paquetes de sesiones."],
+  ["¿Puedo cambiar mi horario?","Sí. Solo pedimos aviso con 24 horas de antelación por WhatsApp."]
+];
+
+/* Quiz: cada resposta soma pontos para os tratamentos */
+const QUIZ = [
+  {p:"¿Qué es lo que más quieres mejorar?", o:[
+    ["Piel grasa, puntos negros o poros", {limpeza:3,skincare:1}],
+    ["Manchas y tono irregular", {peeling:3,skincare:1}],
+    ["Flacidez y firmeza", {radio:3}],
+    ["Hinchazón y sensación de pesadez", {drenagem:3}],
+    ["Quiero relajarme y desconectar", {relax:3}]]},
+  {p:"¿Qué zona quieres tratar?", o:[
+    ["Rostro", {limpeza:1,peeling:1,skincare:1,radio:1}],
+    ["Cuerpo", {drenagem:2,radio:1,relax:1}],
+    ["Ambos", {radio:1,drenagem:1}]]},
+  {p:"¿Cuánto tiempo tienes para cuidarte?", o:[
+    ["Una sesión de vez en cuando", {limpeza:1,relax:1,skincare:1}],
+    ["Cada semana, por un tiempo", {peeling:1,radio:1,drenagem:1}],
+    ["Quiero empezar y ver qué indica la evaluación", {skincare:1}]]}
+];
+/* ================= fim da configuração ================= */
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const wa = t => `https://wa.me/${CLINICA.whatsapp}?text=${encodeURIComponent(t)}`;
+const abrirLink = url => { const a=document.createElement("a"); a.href=url; a.target="_blank"; a.rel="noopener"; document.body.appendChild(a); a.click(); a.remove(); };
+const seta = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+/* tratamentos com abas */
+const cats = [...new Set(TRATAMENTOS.map(t=>t.cat))];
+let aba = cats[0];
+function renderAbas(){ $("#abas").innerHTML = cats.map(c=>`<button type="button" role="tab" aria-selected="${c===aba}">${esc(c)}</button>`).join(""); }
+function renderTrat(){
+  $("#trat").innerHTML = TRATAMENTOS.filter(t=>t.cat===aba).map(t=>`
+    <article class="tc">
+      <div class="img"><img src="${esc(t.foto)}" alt="${esc(t.nome)}" loading="lazy"><span class="tempo">${esc(t.tempo)}</span></div>
+      <div class="c">
+        <h3>${esc(t.nome)}</h3>
+        <p>${esc(t.texto)}</p>
+        <ul>${t.itens.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>
+        <a href="${wa(`¡Hola! Me interesa ${t.nome} y me gustaría agendar una evaluación.`)}" target="_blank" rel="noopener"><span>Agendar este tratamiento</span>${seta}</a>
+      </div>
+    </article>`).join("");
+}
+$("#abas").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;aba=b.textContent;renderAbas();renderTrat();});
+
+/* quiz */
+let passo = 0, pontos = {}, hist = [];
+function renderQuiz(){
+  const pct = Math.round(passo/QUIZ.length*100);
+  if(passo < QUIZ.length){
+    const q = QUIZ[passo];
+    $("#painel").innerHTML = `
+      <div class="barra"><i style="width:${pct}%"></i></div>
+      <div class="passo-q">
+        <div class="etapa">Pregunta ${passo+1} de ${QUIZ.length}</div>
+        <h3>${esc(q.p)}</h3>
+        <div class="opcoes">${q.o.map((o,i)=>`<button type="button" data-i="${i}"><i>${String.fromCharCode(65+i)}</i>${esc(o[0])}</button>`).join("")}</div>
+      </div>
+      ${passo>0?'<button class="voltar" type="button" data-voltar>← Volver</button>':""}`;
+  } else {
+    const ranking = Object.entries(pontos).sort((a,b)=>b[1]-a[1]);
+    const t = TRATAMENTOS.find(x=>x.id===(ranking[0]?ranking[0][0]:"skincare"));
+    const seg = ranking[1] ? TRATAMENTOS.find(x=>x.id===ranking[1][0]) : null;
+    $("#painel").innerHTML = `
+      <div class="barra"><i style="width:100%"></i></div>
+      <div class="etapa">Tu resultado</div>
+      <div class="resultado">
+        <img src="${esc(t.foto)}" alt="${esc(t.nome)}">
+        <div>
+          <h3>${esc(t.nome)}</h3>
+          <p>${esc(t.texto)}${seg?` También combina con <b>${esc(seg.nome)}</b>.`:""}</p>
+          <a class="btn" href="${wa(`¡Hola! Hice el quiz en el sitio y el resultado fue ${t.nome}. Me gustaría agendar una evaluación.`)}" target="_blank" rel="noopener">Agendar evaluación ${seta}</a>
+        </div>
+      </div>
+      <p style="font-size:13px;color:var(--soft);margin:20px 0 0">El resultado es una sugerencia. La indicación final se hace en la evaluación con la profesional.</p>
+      <button class="voltar" type="button" data-reiniciar>↺ Repetir el quiz</button>`;
+  }
+}
+$("#painel").addEventListener("click",e=>{
+  const op=e.target.closest("[data-i]");
+  if(op){ const add=QUIZ[passo].o[+op.dataset.i][1]; hist.push(add); for(const k in add) pontos[k]=(pontos[k]||0)+add[k]; passo++; renderQuiz(); return; }
+  if(e.target.closest("[data-voltar]")){ const add=hist.pop(); for(const k in add) pontos[k]-=add[k]; passo--; renderQuiz(); return; }
+  if(e.target.closest("[data-reiniciar]")){ passo=0; pontos={}; hist=[]; renderQuiz(); }
+});
+
+/* FAQ */
+$("#faq").innerHTML = FAQ.map((f,i)=>`<details ${i===0?"open":""}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+
+/* agendamento */
+const PERIODOS = ["Mañana","Tarde","Noche","Sábado"];
+let periodo = PERIODOS[0];
+const renderPer = () => $("#per").innerHTML = PERIODOS.map(p=>`<button type="button" aria-pressed="${p===periodo}">${p}</button>`).join("");
+$("#per").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;periodo=b.textContent;renderPer();});
+$("#f-trat").innerHTML = ["Aún no sé, quiero orientación",...TRATAMENTOS.map(t=>t.nome)].map(n=>`<option>${esc(n)}</option>`).join("");
+const hoje=new Date(), pad=n=>String(n).padStart(2,"0");
+$("#f-data").min = `${hoje.getFullYear()}-${pad(hoje.getMonth()+1)}-${pad(hoje.getDate())}`;
+const tel=$("#f-tel");
+tel.addEventListener("input",()=>{let d=tel.value.replace(/\D/g,"").slice(0,11);tel.value=d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d;});
+$("#form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const nome=$("#f-nome").value.trim(), fone=tel.value.replace(/\D/g,"");
+  $("#e-nome").textContent = nome.length<2?"Indica tu nombre.":"";
+  $("#e-tel").textContent = fone.length<10?"Indica un WhatsApp con código de área.":"";
+  if(nome.length<2||fone.length<10) return;
+  const data=$("#f-data").value, obs=$("#f-msg").value.trim();
+  const msg=`¡Hola! Me llamo ${nome} y me gustaría agendar una evaluación.\nTratamiento: ${$("#f-trat").value}\nHorario: ${periodo}`+(data?`\nFecha preferida: ${data.split("-").reverse().join("/")}`:"")+`\nMi WhatsApp: ${tel.value}`+(obs?`\nObservación: ${obs}`:"");
+  const link=wa(msg), ok=$("#ok");
+  ok.style.display="block"; ok.innerHTML=`Todo listo, ${esc(nome)}! <a href="${link}" target="_blank" rel="noopener">Toca aquí si WhatsApp no se abre solo</a>.`;
+  abrirLink(link);
+});
+
+/* textos */
+$("#i-end").textContent=CLINICA.endereco; $("#i-hor").textContent=CLINICA.horario; $("#i-ig").textContent=CLINICA.instagram;
+$("#wa").href=wa("¡Hola! Vengo del sitio y me gustaría agendar una evaluación.");
+$("#ano").textContent=hoje.getFullYear();
+
+/* cabeçalho, parallax e animações */
+const topo=$("#topo"), esp=$("#espaco"), espImg=$("#esp-img");
+const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function aoRolar(){
+  topo.classList.toggle("solid", scrollY>40);
+  if(!reduz){ const r=esp.getBoundingClientRect(); if(r.bottom>0&&r.top<innerHeight){ espImg.style.transform=`translateY(${(r.top+r.height/2-innerHeight/2)*-.12}px)`; } }
+}
+addEventListener("scroll",aoRolar,{passive:true}); aoRolar();
+const obs=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("on"); obs.unobserve(en.target); } }),{threshold:.15});
+document.querySelectorAll(".reveal,#retrato,#linha").forEach(el=>obs.observe(el));
+
+renderAbas(); renderTrat(); renderQuiz(); renderPer();
+}
+</script>
+<style id="i18n-sw-css">.i18n-sw{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;gap:2px;padding:4px;border-radius:999px;background:rgba(20,20,20,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(0,0,0,.25);font:600 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;letter-spacing:.06em}.i18n-sw a{color:#e9e6e1;text-decoration:none;padding:8px 10px;border-radius:999px;min-width:36px;text-align:center}.i18n-sw a:hover{background:rgba(255,255,255,.12)}.i18n-sw a[aria-current=true]{background:#fff;color:#111}.i18n-sw a:focus-visible{outline:2px solid #fff;outline-offset:2px}</style><nav class="i18n-sw" aria-label="Idioma"><a href="../" hreflang="pt" lang="pt" aria-current="false">PT</a><a href="../en/" hreflang="en" lang="en" aria-current="false">EN</a><a href="./" hreflang="es" lang="es" aria-current="true">ES</a></nav>
+</body>
+</html>
