@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurora Estética Avançada</title>
+<meta name="claude:search" content="Landing page de uma clínica de estética fictícia, feita como projeto conceito de portfólio. Mostra procedimentos faciais e corporais, diferenciais, etapas do atendimento, perguntas frequentes e um formulário que abre o WhatsApp. Visual elegante em verde profundo e rosé com detalhes dourados.">
+<meta name="description" content="Aurora Estética Avançada: tratamentos faciais e corporais com avaliação personalizada. Agende sua avaliação pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--deep:light-dark(#173532,#0f2321);--blush:light-dark(#f6e6df,#1b2a28);--paper:light-dark(#fffaf7,#132220);--ink:light-dark(#1d2b2a,#f1e9e4);--soft:light-dark(#566664,#b9c4c1);--gold:#c9a35b;--line:light-dark(#e8d6cd,#2b3d3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--gold);color:#1a1a14;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:700 16px Manrope,sans-serif;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px #c9a35b55}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+section{padding:88px 0}
+.lead{color:var(--soft);max-width:60ch;font-size:17px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ===== Cabeçalho ===== -->
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(8px);color:#f6ede7}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font:22px "DM Serif Display",serif}
+header nav{display:flex;gap:26px}
+header nav a{color:#e9ddd6;text-decoration:none;font-weight:500}
+header nav a:hover{color:var(--gold)}
+header .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:860px){header nav{display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Aurora Estética, início">
+      <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="11" fill="none" stroke="#c9a35b" stroke-width="2"/><path d="M4 22h32" stroke="#c9a35b" stroke-width="2"/><path d="M20 4v6M8 9l4 4M32 9l-4 4" stroke="#c9a35b" stroke-width="2" stroke-linecap="round"/></svg>
+      Aurora
+    </a>
+    <nav aria-label="Seções">
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn" href="#agendar">Agendar avaliação</a>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<style>
+.hero{background:var(--deep);color:#f6ede7;padding:72px 0 96px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,66px)}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{color:#d6cbc4;font-size:18px;max-width:52ch;margin:22px 0 30px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.trust{display:flex;flex-wrap:wrap;gap:28px;margin-top:40px;padding-top:28px;border-top:1px solid #ffffff22}
+.trust b{display:block;font:30px "DM Serif Display",serif;color:var(--gold)}
+.trust span{font-size:14px;color:#cbbfb8}
+.art{position:relative;aspect-ratio:1/1.05;border-radius:220px 220px 28px 28px;background:linear-gradient(160deg,#f6e6df,#e7c7bb);overflow:hidden;box-shadow:0 30px 60px #0006}
+.art>svg{position:absolute;inset:0;width:100%;height:100%}
+.badge{position:absolute;left:-14px;bottom:36px;background:var(--paper);color:var(--ink);border-radius:18px;padding:14px 18px;box-shadow:0 14px 30px #0004;display:flex;gap:12px;align-items:center;font-size:14px;animation:float 5s ease-in-out infinite}
+.badge i{width:40px;height:40px;border-radius:50%;background:var(--deep);display:grid;place-items:center;flex:none}
+@keyframes float{50%{transform:translateY(-8px)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.art{max-width:420px;margin:0 auto;width:100%}.badge{left:8px}}
+</style>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>Sua pele no <em>melhor momento</em>, com resultado natural</h1>
+      <p>Tratamentos faciais e corporais planejados depois de uma avaliação individual. Tecnologia atual, protocolos seguros e um atendimento que respeita o seu tempo.</p>
+      <div class="ctas">
+        <a class="btn" href="#agendar">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.3-.7-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+          Quero minha avaliação
+        </a>
+        <a class="btn ghost" href="#tratamentos">Ver tratamentos</a>
+      </div>
+      <div class="trust">
+        <div><b>Avaliação</b><span>individual antes de tudo</span></div>
+        <div><b>Protocolos</b><span>montados para cada pele</span></div>
+        <div><b>Retorno</b><span>acompanhamento incluso</span></div>
+      </div>
+    </div>
+    <div class="art" role="img" aria-label="Ilustração de um rosto em perfil cercado por folhas">
+      <svg viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <circle cx="270" cy="120" r="70" fill="#fff6f1" opacity=".7"/>
+        <path d="M0 330 Q120 280 200 320 T400 300 V420 H0Z" fill="#173532" opacity=".12"/>
+        <g fill="none" stroke="#173532" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M150 400c6-40 2-70-14-92-12-16-20-30-18-50 2-18-8-28-18-38 8-4 14-10 16-18-6-4-8-10-6-16 8 0 10-4 10-10-4-8-4-16 2-26-10-18-8-44 6-66 22-34 66-48 106-36 44 14 70 56 64 104-4 34-22 60-26 88-4 30 6 60 28 104"/>
+          <path d="M128 180c6 2 12 1 18-3"/>
+          <path d="M120 238c8 4 16 4 22-2"/>
+        </g>
+        <g fill="#c9a35b">
+          <path d="M300 300c30-30 70-28 90-10-28 6-50 22-90 10Z"/>
+          <path d="M310 260c18-34 52-44 78-34-22 12-40 32-78 34Z" opacity=".75"/>
+          <path d="M40 120c10-30 40-46 64-40-14 14-30 34-64 40Z" opacity=".7"/>
+        </g>
+        <g fill="#173532" opacity=".85">
+          <path d="M330 350c20-14 46-12 60 0-20 4-38 10-60 0Z"/>
+          <path d="M60 80c4-20 24-34 40-32-8 12-18 26-40 32Z"/>
+        </g>
+        <path d="M300 300C330 330 350 370 352 420M310 260c20 40 30 90 26 160" stroke="#173532" stroke-width="2" fill="none" opacity=".5"/>
+      </svg>
+      <div class="badge"><i><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10" stroke="#c9a35b" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg></i><div><b>Plano personalizado</b><br>feito na sua primeira consulta</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Tratamentos ===== -->
+<style>
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{background:var(--blush);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #17353222}
+.card .ic{width:54px;height:54px;border-radius:16px;background:var(--deep);display:grid;place-items:center}
+.card h3{font-size:24px}
+.card p{margin:0;color:var(--soft)}
+.card .tag{margin-top:auto;font-size:14px;font-weight:600;color:var(--ink)}
+.card a{color:inherit;font-weight:700;text-decoration-color:var(--gold);text-underline-offset:4px}
+</style>
+<section id="tratamentos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Tratamentos</h2>
+        <p class="lead">Cada protocolo começa com uma conversa: o que incomoda você, como é sua rotina e qual resultado faz sentido.</p>
+      </div>
+      <a class="btn ghost" href="#agendar">Não sei qual escolher</a>
+    </div>
+    <div class="grid" id="lista-tratamentos"></div>
+  </div>
+</section>
+
+<!-- ===== Diferenciais ===== -->
+<style>
+.dif{background:var(--deep);color:#f3ebe6}
+.dif .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.dif .lead{color:#cfc4bd}
+.dif ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.dif li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:18px;padding:22px 0;border-bottom:1px solid #ffffff1f}
+.dif li b{display:block;font:22px "DM Serif Display",serif;margin-bottom:4px}
+.dif li span{color:#cfc4bd}
+.dif .n{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center}
+@media(max-width:860px){.dif .wrap{grid-template-columns:1fr}}
+</style>
+<section class="dif" id="diferenciais">
+  <div class="wrap">
+    <div>
+      <h2>Por que escolher a Aurora</h2>
+      <p class="lead">Estética séria é feita de critério. Aqui você sabe o que vai ser feito, por que e o que esperar de cada sessão.</p>
+      <a class="btn" href="#agendar" style="margin-top:20px">Falar com a equipe</a>
+    </div>
+    <ul id="lista-dif"></ul>
+  </div>
+</section>
+
+<!-- ===== Como funciona ===== -->
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s;position:relative}
+.step{position:relative;padding-top:64px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:48px;height:48px;border-radius:50%;background:var(--gold);color:#1a1a14;display:grid;place-items:center;font:22px "DM Serif Display",serif}
+.step::after{content:"";position:absolute;top:24px;left:60px;right:-8px;height:2px;background:var(--line)}
+.step:last-child::after{display:none}
+.step h3{font-size:22px;margin-bottom:6px}
+.step p{margin:0;color:var(--soft)}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.step::after{display:none}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Como funciona</h2><p class="lead">Do primeiro contato ao resultado, em quatro passos simples.</p></div></div>
+    <div class="steps">
+      <div class="step"><h3>Você chama no WhatsApp</h3><p>Conte o que deseja tratar e escolha o melhor horário para a avaliação.</p></div>
+      <div class="step"><h3>Avaliação individual</h3><p>Analisamos sua pele, seu histórico e seus objetivos com calma.</p></div>
+      <div class="step"><h3>Plano sob medida</h3><p>Você recebe o protocolo recomendado, o número de sessões e o investimento.</p></div>
+      <div class="step"><h3>Acompanhamento</h3><p>Registramos a evolução e ajustamos o tratamento sempre que preciso.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Depoimentos (ilustrativos) ===== -->
+<style>
+.dep{background:var(--blush)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.quote{background:var(--paper);border-radius:22px;padding:28px;margin:0}
+.quote p{margin:0 0 18px;font:20px/1.45 "DM Serif Display",serif}
+.quote footer{display:flex;align-items:center;gap:12px;color:var(--soft);font-size:14px}
+.quote footer i{width:40px;height:40px;border-radius:50%;background:var(--deep);color:var(--gold);display:grid;place-items:center;font-style:normal;font-weight:700}
+.note{font-size:13px;color:var(--soft);margin-top:18px}
+</style>
+<section class="dep" id="depoimentos">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>O que dizem nossas clientes</h2></div></div>
+    <div class="quotes" id="lista-dep"></div>
+    <p class="note">Depoimentos ilustrativos deste projeto conceito. No site real, entram os relatos autorizados das clientes.</p>
+  </div>
+</section>
+
+<!-- ===== Dúvidas ===== -->
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font-weight:700;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:28px "DM Serif Display",serif;color:var(--gold);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 18px;color:var(--soft)}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr;gap:24px}}
+</style>
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <div><h2>Dúvidas frequentes</h2><p class="lead">Não encontrou sua pergunta? Mande no WhatsApp que a equipe responde.</p></div>
+    <div id="lista-faq"></div>
+  </div>
+</section>
+
+<!-- ===== Agendar ===== -->
+<style>
+.cta{background:var(--deep);color:#f3ebe6}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.cta .lead{color:#cfc4bd}
+.info{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.info li{display:flex;gap:12px;align-items:center;color:#e2d8d2}
+.info svg{flex:none}
+form{background:var(--paper);color:var(--ink);border-radius:26px;padding:32px;display:grid;gap:16px;box-shadow:0 30px 60px #0005}
+label{display:grid;gap:6px;font-weight:600;font-size:14px}
+input,select,textarea{font:16px Manrope,sans-serif;padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);width:100%;min-height:48px}
+textarea{min-height:96px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.err{color:#c0392b;font-size:13px;min-height:1em}
+form .btn{justify-content:center;width:100%}
+.ok{display:none;background:#e5f1ec;color:#174235;border-radius:12px;padding:14px;font-size:14px}
+@media(max-width:860px){.cta .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.row2{grid-template-columns:1fr}form{padding:22px}}
+</style>
+<section class="cta" id="agendar">
+  <div class="wrap">
+    <div>
+      <h2>Agende sua avaliação</h2>
+      <p class="lead">Preencha os campos e sua mensagem já sai pronta para o nosso WhatsApp. A equipe responde em horário comercial.</p>
+      <ul class="info">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#c9a35b" d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg>Rua das Flores, 120, Centro</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#c9a35b" stroke-width="2"/><path d="M12 7v5l3 2" stroke="#c9a35b" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Segunda a sexta, 9h às 19h · Sábado, 9h às 13h</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#c9a35b" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#c9a35b" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#c9a35b"/></svg>@aurora.estetica</li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <label>Seu nome<input id="f-nome" autocomplete="name" placeholder="Como podemos te chamar?"><span class="err" id="e-nome"></span></label>
+      <div class="row2">
+        <label>WhatsApp<input id="f-tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000"><span class="err" id="e-tel"></span></label>
+        <label>Período preferido<select id="f-per"><option>Manhã</option><option>Tarde</option><option>Noite</option><option>Sábado</option></select></label>
+      </div>
+      <label>Tratamento de interesse<select id="f-trat"></select></label>
+      <label>Conte um pouco (opcional)<textarea id="f-msg" placeholder="Ex.: quero melhorar manchas no rosto"></textarea></label>
+      <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+      <div class="ok" id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Rodapé ===== -->
+<style>
+.foot{background:#0f2321;color:#a9b7b4;padding:36px 0;font-size:14px}
+.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{color:#e2d8d2}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px #0004;transition:transform .2s}
+.wa:hover{transform:scale(1.08)}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span id="ano"></span> Aurora Estética Avançada · Projeto conceito de portfólio</span>
+    <span>Responsável técnica: nome e registro profissional no site real</span>
+  </div>
+</footer>
+<a class="wa" id="wa" href="#agendar" aria-label="Falar pelo WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.3-.7-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+</a>
+
+<script>
+{
+/* ===== CONFIGURAÇÃO: edite aqui ===== */
+const WHATSAPP = "5585900000000"; // DDI + DDD + número, só dígitos
+
+const tratamentos = [
+  {nome:"Limpeza de pele profunda", texto:"Remove impurezas, desobstrui poros e devolve o viço da pele.", info:"60 min · todos os tipos de pele", icone:"gota"},
+  {nome:"Peeling químico", texto:"Renova a camada superficial e suaviza manchas e marcas de acne.", info:"Protocolo em sessões", icone:"brilho"},
+  {nome:"Microagulhamento", texto:"Estimula colágeno para melhorar textura, poros e cicatrizes.", info:"Indicado após avaliação", icone:"pontos"},
+  {nome:"Drenagem linfática", texto:"Reduz inchaço, melhora a circulação e traz sensação de leveza.", info:"50 min · corporal", icone:"onda"},
+  {nome:"Radiofrequência", texto:"Aquece camadas profundas para firmeza do rosto e do corpo.", info:"Sem tempo de recuperação", icone:"sol"},
+  {nome:"Skincare orientado", texto:"Rotina de cuidados em casa montada para a sua pele.", info:"Inclusa no acompanhamento", icone:"folha"}
+];
+
+const diferenciais = [
+  ["Avaliação antes de qualquer procedimento","Nada é indicado sem entender sua pele, seu histórico e seus objetivos."],
+  ["Resultado natural","O foco é realçar o que é seu, com mudanças graduais e harmoniosas."],
+  ["Materiais descartáveis e ambiente higienizado","Biossegurança em cada etapa do atendimento."],
+  ["Acompanhamento da evolução","Registro de cada sessão e ajustes no plano quando necessário."]
+];
+
+const depoimentos = [
+  ["Fui muito bem orientada desde a avaliação. Entendi cada etapa e o resultado ficou do jeito que eu queria, natural.","Mariana","Limpeza e peeling"],
+  ["Ambiente acolhedor e atendimento pontual. Sinto que a equipe realmente acompanha minha evolução.","Carla","Microagulhamento"],
+  ["A drenagem virou parte da minha rotina. Explicaram tudo com clareza e sem pressa.","Renata","Drenagem linfática"]
+];
+
+const faq = [
+  ["A avaliação é obrigatória?","Sim. É nela que entendemos sua pele e indicamos o tratamento certo, com o número de sessões e o investimento."],
+  ["Quanto tempo leva para ver resultado?","Depende do protocolo. Alguns tratamentos mostram diferença na primeira sessão; outros evoluem ao longo das semanas. Tudo é explicado na avaliação."],
+  ["Os procedimentos doem?","A maioria é confortável. Quando há algum desconforto, usamos técnicas para deixá-lo mínimo e você é avisada antes."],
+  ["Quais formas de pagamento vocês aceitam?","Pix, cartão de débito e crédito, com parcelamento em pacotes de sessões."],
+  ["Posso remarcar meu horário?","Pode. Pedimos apenas aviso com 24 horas de antecedência pelo WhatsApp."]
+];
+/* ===== fim da configuração ===== */
+
+const icones = {
+  gota:'<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11Z"/>',
+  brilho:'<path d="M12 3v6M12 15v6M3 12h6M15 12h6M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/>',
+  pontos:'<circle cx="7" cy="7" r="1.5"/><circle cx="12" cy="7" r="1.5"/><circle cx="17" cy="7" r="1.5"/><circle cx="7" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="17" cy="12" r="1.5"/><circle cx="7" cy="17" r="1.5"/><circle cx="12" cy="17" r="1.5"/><circle cx="17" cy="17" r="1.5"/>',
+  onda:'<path d="M3 9c3-3 6 3 9 0s6 3 9 0M3 15c3-3 6 3 9 0s6 3 9 0"/>',
+  sol:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',
+  folha:'<path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15Z"/><path d="M5 19 14 10"/>'
+};
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const svg = k => `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a35b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icones[k]||icones.brilho}</svg>`;
+const wa = txt => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(txt)}`;
+
+document.getElementById("lista-tratamentos").innerHTML = tratamentos.map(t=>`
+  <article class="card">
+    <div class="ic">${svg(t.icone)}</div>
+    <h3>${esc(t.nome)}</h3>
+    <p>${esc(t.texto)}</p>
+    <span class="tag">${esc(t.info)}</span>
+    <a href="${wa("Olá! Tenho interesse em " + t.nome + " e gostaria de agendar uma avaliação.")}" target="_blank" rel="noopener">Quero saber mais →</a>
+  </article>`).join("");
+
+document.getElementById("lista-dif").innerHTML = diferenciais.map((d,i)=>`
+  <li><span class="n">${svg(["brilho","folha","gota","sol"][i%4])}</span><div><b>${esc(d[0])}</b><span>${esc(d[1])}</span></div></li>`).join("");
+
+document.getElementById("lista-dep").innerHTML = depoimentos.map(d=>`
+  <blockquote class="quote"><p>“${esc(d[0])}”</p><footer><i>${esc(d[1][0])}</i><span><b>${esc(d[1])}</b><br>${esc(d[2])}</span></footer></blockquote>`).join("");
+
+document.getElementById("lista-faq").innerHTML = faq.map((f,i)=>`
+  <details ${i===0?"open":""}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+
+const sel = document.getElementById("f-trat");
+sel.innerHTML = ["Ainda não sei, quero orientação",...tratamentos.map(t=>t.nome)].map(n=>`<option>${esc(n)}</option>`).join("");
+
+document.getElementById("wa").href = wa("Olá! Vim pelo site e gostaria de agendar uma avaliação.");
+document.getElementById("ano").textContent = new Date().getFullYear();
+
+const tel = document.getElementById("f-tel");
+tel.addEventListener("input",()=>{
+  let d = tel.value.replace(/\D/g,"").slice(0,11);
+  tel.value = d.length>6 ? `(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}` : d.length>2 ? `(${d.slice(0,2)}) ${d.slice(2)}` : d;
+});
+
+document.getElementById("form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const nome = document.getElementById("f-nome").value.trim();
+  const fone = tel.value.replace(/\D/g,"");
+  document.getElementById("e-nome").textContent = nome.length<2 ? "Informe seu nome." : "";
+  document.getElementById("e-tel").textContent = fone.length<10 ? "Informe um WhatsApp com DDD." : "";
+  if(nome.length<2 || fone.length<10) return;
+  const msg = `Olá! Meu nome é ${nome}. Gostaria de agendar uma avaliação.\nTratamento: ${sel.value}\nPeríodo: ${document.getElementById("f-per").value}\nMeu WhatsApp: ${tel.value}` + (document.getElementById("f-msg").value.trim() ? `\nObservação: ${document.getElementById("f-msg").value.trim()}` : "");
+  const link = wa(msg);
+  const ok = document.getElementById("ok");
+  ok.style.display = "block";
+  ok.innerHTML = `Tudo certo, ${esc(nome)}! <a href="${link}" target="_blank" rel="noopener">Toque aqui para abrir o WhatsApp</a> com sua mensagem pronta.`;
+  try{ window.open(link,"_blank"); }catch(_){}
+});
+}
+</script>
+</body>
+</html>
